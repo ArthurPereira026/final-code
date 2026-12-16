@@ -1,0 +1,50 @@
+/* indicadores */
+.indicadores {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.indicadores div {
+    flex: 1;
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+    border-top: 4px solid #f97316;
+    text-align: center;
+}
+
+.indicadores strong {
+    display: block;
+    font-size: 28px;
+}
+
+/* pesquisa e filtros */
+.filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.filtros input {
+    flex: 1;
+    min-width: 200px;
+}
+
+/* celular */
+@media (max-width: 700px) {
+    .indicadores,
+    .filtros {
+        flex-direction: column;
+    }
+
+    .filtros input {
+        flex: none;
+        min-width: 0;
+    }
+
+    .filtros .botao {
+        text-align: center;
+    }
+}
